@@ -13,6 +13,9 @@ def simulate_neutron_star(mass, radius, rotation_rate, duration):
     time_points = np.linspace(0, duration, 100)
     luminosity = np.sin(time_points * rotation_rate) * 1e30 + 2e30 # Arbitrary luminosity variation
     
+    # Adding a new comment for the PR
+    # This model could be expanded to include gravitational wave emission.
+    
     return {"time": time_points.tolist(), "luminosity": luminosity.tolist()}
 
 if __name__ == "__main__":
